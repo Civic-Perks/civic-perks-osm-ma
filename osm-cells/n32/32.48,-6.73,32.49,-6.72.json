@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.48,"west":-6.73,"north":32.49,"east":-6.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8252532435",32.48172,-6.72415,"","amenity/fuel"],["way/207995370",32.48229,-6.72112,"Poste 225/60 KV Fki Ben Salah","power/substation"]]}
